@@ -1,0 +1,62 @@
+{
+  "class_names": [
+    "Melanocytic nevi",
+    "Melanoma",
+    "Benign keratosis",
+    "Basal cell carcinoma",
+    "Actinic keratosis",
+    "Vascular lesion",
+    "Dermatofibroma"
+  ],
+  "severity": {
+    "Melanocytic nevi": "low",
+    "Melanoma": "high",
+    "Benign keratosis": "low",
+    "Basal cell carcinoma": "high",
+    "Actinic keratosis": "medium",
+    "Vascular lesion": "medium",
+    "Dermatofibroma": "low"
+  },
+  "disease_info": {
+    "Melanocytic nevi": {
+      "description": "Commonly known as moles. Usually benign pigmented spots on the skin.",
+      "advice": "Monitor for changes in size, shape, or color. Generally harmless.",
+      "see_doctor": false
+    },
+    "Melanoma": {
+      "description": "A serious form of skin cancer that develops from melanocytes.",
+      "advice": "Seek immediate medical attention. Early detection is critical.",
+      "see_doctor": true
+    },
+    "Benign keratosis": {
+      "description": "Non-cancerous skin growths that appear as waxy, scaly patches.",
+      "advice": "Usually harmless. Consult a dermatologist if irritated or changing.",
+      "see_doctor": false
+    },
+    "Basal cell carcinoma": {
+      "description": "The most common type of skin cancer, grows slowly and rarely spreads.",
+      "advice": "Consult a dermatologist soon. Highly treatable when caught early.",
+      "see_doctor": true
+    },
+    "Actinic keratosis": {
+      "description": "Rough, scaly patches caused by years of sun exposure. Pre-cancerous.",
+      "advice": "See a doctor \u2014 can develop into skin cancer if untreated.",
+      "see_doctor": true
+    },
+    "Vascular lesion": {
+      "description": "Abnormalities of blood vessels including hemangiomas and port-wine stains.",
+      "advice": "Usually benign. Consult a doctor if growing or bleeding.",
+      "see_doctor": false
+    },
+    "Dermatofibroma": {
+      "description": "Harmless skin growths that usually appear on the legs.",
+      "advice": "Benign and harmless. No treatment usually needed.",
+      "see_doctor": false
+    }
+  },
+  "img_size": [
+    224,
+    224
+  ],
+  "val_accuracy": 0.7555000185966492
+}
